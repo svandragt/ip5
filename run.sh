@@ -1,0 +1,1 @@
+uv run --with requests --with requests-oauthlib ip5.py
