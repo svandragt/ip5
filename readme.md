@@ -196,4 +196,4 @@ It is not intended to be a full Instapaper client.
 
 ## License
 
-MIT (or whatever you prefer)
+MIT 
